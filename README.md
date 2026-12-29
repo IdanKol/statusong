@@ -20,9 +20,9 @@ It works with Spotify, Apple Music, YouTube and almost anything else that plays 
 
 <br/>
 
-## Seven layouts. All free.
+## Eight layouts. All free.
 
-<img src="docs/layouts.webp" width="100%" alt="The seven StatuSong layouts playing the same song: Cinema, Side by Side, Kinetic, Immersive, Read Along, Scrolling and Classic" />
+<img src="docs/layouts.webp" width="100%" alt="The eight StatuSong layouts playing the same song: Cinema, Side by Side, Chat, Kinetic, Immersive, Read Along, Scrolling and Classic" />
 
 <br/>
 
@@ -37,7 +37,7 @@ The same song on both. The difference is what you see.
 | | Free | Pro |
 |---|:---:|:---:|
 | Live synced lyrics in the app | ✅ | ✅ |
-| Seven layouts, full-screen Cinema and one-tap looks | ✅ | ✅ |
+| Eight layouts, full-screen Cinema and one-tap looks | ✅ | ✅ |
 | Lyrics on your desktop (Windows 11) | ✅ | ✅ |
 | Artist search, your own music videos behind the lyrics, FPS Boost | ✅ | ✅ |
 | **Live lyrics on your Discord profile** | | ✅ |
@@ -49,7 +49,22 @@ Pro is **$7, once**. No subscription, 7-day refund. [Get Pro](https://statusong.
 
 <br/>
 
-## New in 1.8
+## New in 1.9: Chat
+
+<div align="center">
+<img src="docs/chat.webp" width="100%" alt="The Chat layout in the real StatuSong app: lyrics arrive as blue and grey message bubbles, whole lines in Free, word by word in Pro" />
+<br/><sub>Your song texts you. Filmed in the app, with the old song Clementine.</sub>
+</div>
+
+<br/>
+
+- **Chat:** every line pops in like a text message, with the song card on top and typing dots in the breaks. Free.
+- **Word by word** (Pro): the words arrive inside the bubble as they are sung.
+- **No lyrics for a song?** The app now tells you why.
+
+<br/>
+
+## Also new, in 1.8
 
 <div align="center">
 <img src="docs/looks.webp" width="100%" alt="The real StatuSong app: tapping Party, Vice City and Rainbow changes how the lyrics look" />
